@@ -12548,3 +12548,58 @@ Require stack:
 [2026-12-01T10:38:23.422Z] [INFO ]     Portal BP-e          ok         0 item(ns)  306ms
 [2026-12-01T10:38:23.422Z] [INFO ]     NFS-e RTC            ok         0 item(ns)  9684ms
 [2026-12-01T10:38:23.422Z] [INFO ] ══════════════════════════════════════════════════
+[2026-12-02T17:20:42.821Z] [INFO ] ══════════════════════════════════════════════════
+[2026-12-02T17:20:42.822Z] [INFO ]   TERA Curador Reforma v2  —  Início de execução 
+[2026-12-02T17:20:42.822Z] [INFO ] ══════════════════════════════════════════════════
+[2026-12-02T17:20:42.861Z] [INFO ] Data verificação (BRT): 02/12/2026
+[2026-12-02T17:20:42.862Z] [INFO ] Data execução    (BRT): 02/12/2026 14:20:42
+[2026-12-02T17:20:42.862Z] [INFO ] [CT-e] Iniciando coleta
+[2026-12-02T17:20:43.774Z] [INFO ] [CT-e] 0 item(ns) do dia
+[2026-12-02T17:20:43.774Z] [INFO ] [1/7] CT-e Informes — 0 item(ns) (912ms)
+[2026-12-02T17:20:43.774Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:20:45.277Z] [INFO ] [NF-e] Iniciando coleta (NTs + Informes Técnicos)
+[2026-12-02T17:20:56.056Z] [INFO ] [NF-e][nota técnica] 0 item(ns) do dia
+[2026-12-02T17:21:08.587Z] [INFO ] [NF-e][informe técnico] 0 item(ns) do dia
+[2026-12-02T17:21:08.587Z] [INFO ] [2/7] Portal NF-e — 0 item(ns) (23311ms)
+[2026-12-02T17:21:08.587Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:21:10.090Z] [INFO ] [CGIBS] Iniciando coleta via RSS
+[2026-12-02T17:21:11.161Z] [INFO ] [CGIBS] 1 item(ns) do dia
+[2026-12-02T17:21:11.161Z] [INFO ] [3/7] CGIBS — 1 item(ns) (1071ms)
+[2026-12-02T17:21:11.161Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:21:12.664Z] [INFO ] [MDF-e] Iniciando coleta
+[2026-12-02T17:21:15.452Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Mdfe/Noticias
+[2026-12-02T17:21:15.838Z] [INFO ] [MDF-e] 0 item(ns) do dia
+[2026-12-02T17:21:15.838Z] [INFO ] [4/7] Portal MDF-e — 0 item(ns) (3175ms)
+[2026-12-02T17:21:15.838Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:21:17.340Z] [INFO ] [NF-ABI] Iniciando coleta
+[2026-12-02T17:21:17.540Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos
+[2026-12-02T17:21:18.371Z] [INFO ] [NF-ABI] 0 item(ns) do dia
+[2026-12-02T17:21:18.371Z] [INFO ] [5/7] Portal NF-ABI — 0 item(ns) (1031ms)
+[2026-12-02T17:21:18.372Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:21:19.873Z] [INFO ] [BP-e] Iniciando coleta
+[2026-12-02T17:21:20.089Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Bpe/Noticias
+[2026-12-02T17:21:20.123Z] [INFO ] [BP-e] 0 item(ns) do dia
+[2026-12-02T17:21:20.123Z] [INFO ] [6/7] Portal BP-e — 0 item(ns) (251ms)
+[2026-12-02T17:21:20.123Z] [INFO ]    ⏳ 1500ms...
+[2026-12-02T17:21:21.623Z] [INFO ] [NFS-e RTC] Iniciando coleta
+[2026-12-02T17:21:28.328Z] [INFO ] [NFS-e RTC] 0 item(ns) do dia
+[2026-12-02T17:21:28.328Z] [INFO ] [7/7] NFS-e RTC — 0 item(ns) (6705ms)
+[2026-12-02T17:21:28.328Z] [INFO ] Resolvendo links diretos dos documentos...
+[2026-12-02T17:21:28.329Z] [WARN ] [linkResolver] Nenhuma estratégia para: https://www.cgibs.gov.br/noticias
+[2026-12-02T17:21:28.329Z] [INFO ] [linkResolver] 0 resolvido(s) · 1 fallback(s) para lista
+[2026-12-02T17:21:28.330Z] [INFO ] JSON salvo: /home/runner/work/TERA-LEI/TERA-LEI/curador-reforma/data/reforma_curadoria.json
+[2026-12-02T17:21:28.330Z] [INFO ] 1 item(ns) → pendente-publicacao/curadoria_02-12-2026.json
+[2026-12-02T17:21:28.330Z] [INFO ] Enviando notificação Telegram...
+[2026-12-02T17:21:28.330Z] [INFO ] [Telegram] Enviando 1 parte(s) para chat_id 1004062605…
+[2026-12-02T17:21:28.792Z] [INFO ] [Telegram] Mensagem enviada (id: 333)
+[2026-12-02T17:21:28.792Z] [INFO ] ══════════════════════════════════════════════════
+[2026-12-02T17:21:28.792Z] [INFO ]   Concluído em 46.0s: 1 item(ns) · 1/7 portais · 0 erro(s) · 0 bloqueado(s)
+[2026-12-02T17:21:28.792Z] [INFO ]   Breakdown por portal:
+[2026-12-02T17:21:28.792Z] [INFO ]     CT-e Informes        ok         0 item(ns)  912ms
+[2026-12-02T17:21:28.792Z] [INFO ]     Portal NF-e          ok         0 item(ns)  23311ms
+[2026-12-02T17:21:28.792Z] [INFO ]     CGIBS                ok         1 item(ns)  1071ms
+[2026-12-02T17:21:28.792Z] [INFO ]     Portal MDF-e         ok         0 item(ns)  3175ms
+[2026-12-02T17:21:28.792Z] [INFO ]     Portal NF-ABI        ok         0 item(ns)  1031ms
+[2026-12-02T17:21:28.792Z] [INFO ]     Portal BP-e          ok         0 item(ns)  251ms
+[2026-12-02T17:21:28.792Z] [INFO ]     NFS-e RTC            ok         0 item(ns)  6705ms
+[2026-12-02T17:21:28.793Z] [INFO ] ══════════════════════════════════════════════════

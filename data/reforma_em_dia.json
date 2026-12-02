@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-01T10:38:40.007805",
+  "ultima_atualizacao": "2026-12-02T17:22:17.692857",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,25 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "4e2bdd099e1ff2fd",
+      "data": "2026-12-02",
+      "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "CBS",
+        "RTC"
+      ],
+      "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "c5c884ced47504b9",
       "data": "2026-11-19",
