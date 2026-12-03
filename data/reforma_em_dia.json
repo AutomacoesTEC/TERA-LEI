@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-02T17:22:17.692857",
+  "ultima_atualizacao": "2026-12-03T21:27:12.413947",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,41 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "4db6966682927633",
+      "data": "2026-12-03",
+      "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "RTC"
+      ],
+      "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
+    {
+      "id": "68232a2e12631f92",
+      "data": "2026-12-03",
+      "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor"
+      ],
+      "resumo": "Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "4e2bdd099e1ff2fd",
       "data": "2026-12-02",

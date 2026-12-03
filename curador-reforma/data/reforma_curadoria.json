@@ -1,11 +1,11 @@
 {
-  "dataVerificacao": "02/12/2026",
-  "dataExecucao": "02/12/2026 14:20:42",
+  "dataVerificacao": "03/12/2026",
+  "dataExecucao": "03/12/2026 18:26:17",
   "portais": [
     {
       "nome": "CT-e Informes",
       "url": "https://www.cte.fazenda.gov.br/portal/informe.aspx",
-      "consultadoEm": "02/12/2026 14:20:42",
+      "consultadoEm": "03/12/2026 18:26:17",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Nenhuma publicação encontrada para a data de hoje."
@@ -13,7 +13,7 @@
     {
       "nome": "Portal NF-e",
       "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
-      "consultadoEm": "02/12/2026 14:20:45",
+      "consultadoEm": "03/12/2026 18:26:20",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Nenhum documento publicado hoje (NTs e Informes Técnicos verificados)."
@@ -21,20 +21,36 @@
     {
       "nome": "CGIBS",
       "url": "https://www.cgibs.gov.br/noticias",
-      "consultadoEm": "02/12/2026 14:21:10",
+      "consultadoEm": "03/12/2026 18:26:33",
       "encontrouItensHoje": true,
       "itens": [
         {
-          "titulo": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
-          "dataPublicacao": "02/12/2026",
+          "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+          "dataPublicacao": "03/12/2026",
           "url": "https://www.cgibs.gov.br/noticias",
-          "resumoCurto": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
+          "resumoCurto": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
           "tags": [
             "IBS",
             "CGIBS",
             "Comitê Gestor",
-            "CBS",
             "RTC"
+          ],
+          "portalOrigem": "CGIBS",
+          "tipoConteudo": "comunicado",
+          "confianca": "alta",
+          "linkLista": "https://www.cgibs.gov.br/noticias",
+          "linkResolvido": false,
+          "status": "vigente"
+        },
+        {
+          "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+          "dataPublicacao": "03/12/2026",
+          "url": "https://www.cgibs.gov.br/noticias",
+          "resumoCurto": "Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13",
+          "tags": [
+            "IBS",
+            "CGIBS",
+            "Comitê Gestor"
           ],
           "portalOrigem": "CGIBS",
           "tipoConteudo": "comunicado",
@@ -49,7 +65,7 @@
     {
       "nome": "Portal MDF-e",
       "url": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Noticias",
-      "consultadoEm": "02/12/2026 14:21:12",
+      "consultadoEm": "03/12/2026 18:26:35",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhuma notícia com a data de hoje encontrada."
@@ -57,7 +73,7 @@
     {
       "nome": "Portal NF-ABI",
       "url": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-      "consultadoEm": "02/12/2026 14:21:17",
+      "consultadoEm": "03/12/2026 18:26:41",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhum documento atualizado hoje."
@@ -65,7 +81,7 @@
     {
       "nome": "Portal BP-e",
       "url": "https://dfe-portal.svrs.rs.gov.br/Bpe/Noticias",
-      "consultadoEm": "02/12/2026 14:21:19",
+      "consultadoEm": "03/12/2026 18:26:45",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhuma notícia com a data de hoje encontrada."
@@ -73,13 +89,13 @@
     {
       "nome": "NFS-e RTC",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
-      "consultadoEm": "02/12/2026 14:21:21",
+      "consultadoEm": "03/12/2026 18:26:46",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhum documento RTC publicado hoje."
     }
   ],
-  "totalItens": 1,
+  "totalItens": 2,
   "totalPortaisVerificados": 7,
   "totalPortaisComItens": 1,
   "totalPortaisSemItens": 6,
