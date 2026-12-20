@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-19T01:08:56.366983",
+  "ultima_atualizacao": "2026-12-20T00:41:45.244891",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,24 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "28f06fb582972829",
+      "data": "2026-12-19",
+      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "RTC"
+      ],
+      "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "7f3b21251687b2b3",
       "data": "2026-12-16",
