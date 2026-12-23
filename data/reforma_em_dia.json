@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-22T03:14:00.666673",
+  "ultima_atualizacao": "2026-12-23T02:05:08.474023",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,23 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "4d2402d88936e1fd",
+      "data": "2026-12-22",
+      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor"
+      ],
+      "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética dentro da entidade, sem prejuízo da competência deliberativa do Conselho Superior",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "28f06fb582972829",
       "data": "2026-12-19",
