@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-23T02:05:08.474023",
+  "ultima_atualizacao": "2026-12-24T02:22:21.032211",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,25 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "c9f668cc0da855c8",
+      "data": "2026-12-23",
+      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "RTC",
+        "Comunicado"
+      ],
+      "resumo": "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores tendo em vista o cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "4d2402d88936e1fd",
       "data": "2026-12-22",
