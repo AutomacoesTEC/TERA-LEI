@@ -1,8 +1,14 @@
 {
-  "ultima_verificacao": "2026-12-24T14:35:01.792826-03:00",
+  "ultima_verificacao": "2026-12-25T14:30:44.984745-03:00",
   "total_leis": 3,
   "alteracoes_pendentes": 0,
   "verificacoes": [
+    {
+      "data": "2026-12-25T14:30:44.984745-03:00",
+      "leis_verificadas": 3,
+      "alteracoes": 0,
+      "detalhes": []
+    },
     {
       "data": "2026-12-24T14:35:01.792826-03:00",
       "leis_verificadas": 3,
