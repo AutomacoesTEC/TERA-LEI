@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-24T02:22:21.032211",
+  "ultima_atualizacao": "2026-12-25T02:22:02.253951",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,68 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "09185e78a30a214e",
+      "data": "2026-12-24",
+      "titulo": "Tabela de Aliquotas da CBS v2.00",
+      "categoria": "Documentação Técnica",
+      "tags": [
+        "NF-ABI",
+        "CBS"
+      ],
+      "resumo": "Acompanha o IT 2026.002 v2.00",
+      "fonte": "Portal NF-ABI",
+      "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT 2026.002 v.2.00 - Aliquotas da CBS.xlsx",
+      "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+      "linkResolvido": true,
+      "status": "vigente"
+    },
+    {
+      "id": "f89874087871386e",
+      "data": "2026-12-24",
+      "titulo": "Tabela de Redutor de Compras governamentais v1.00",
+      "categoria": "Documentação Técnica",
+      "tags": [
+        "NF-ABI"
+      ],
+      "resumo": "Acompanha o IT 2026.005 v1.00",
+      "fonte": "Portal NF-ABI",
+      "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT 2026.005 v.1.00 - Redutor de Compras Governamentais para CBS.xlsx",
+      "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+      "linkResolvido": true,
+      "status": "vigente"
+    },
+    {
+      "id": "0b767b64bca95028",
+      "data": "2026-12-24",
+      "titulo": "Informe Técnico 2026.002 v2.00",
+      "categoria": "Documentação Técnica",
+      "tags": [
+        "NF-ABI",
+        "CBS"
+      ],
+      "resumo": "Divulga tabela de alíquotas da CBS",
+      "fonte": "Portal NF-ABI",
+      "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT 2026.002 v.2.00 - Tabela de Aliquotas da CBS.pdf",
+      "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+      "linkResolvido": true,
+      "status": "vigente"
+    },
+    {
+      "id": "c7bd81ef9d8ab597",
+      "data": "2026-12-24",
+      "titulo": "Informe Técnico 2026.005 v1.00",
+      "categoria": "Documentação Técnica",
+      "tags": [
+        "NF-ABI"
+      ],
+      "resumo": "Divulga a tabela de redutor de compras governamentais",
+      "fonte": "Portal NF-ABI",
+      "link": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT 2026.005 v.1.00 - Tabela de Redutor de Compras Governamentais para CBS.pdf",
+      "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+      "linkResolvido": true,
+      "status": "vigente"
+    },
     {
       "id": "c9f668cc0da855c8",
       "data": "2026-12-23",
