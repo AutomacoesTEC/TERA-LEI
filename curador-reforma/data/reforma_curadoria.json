@@ -1,11 +1,11 @@
 {
-  "dataVerificacao": "24/12/2026",
-  "dataExecucao": "24/12/2026 23:21:19",
+  "dataVerificacao": "25/12/2026",
+  "dataExecucao": "25/12/2026 23:10:07",
   "portais": [
     {
       "nome": "CT-e Informes",
       "url": "https://www.cte.fazenda.gov.br/portal/informe.aspx",
-      "consultadoEm": "24/12/2026 23:21:19",
+      "consultadoEm": "25/12/2026 23:10:07",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Nenhuma publicação encontrada para a data de hoje."
@@ -13,7 +13,7 @@
     {
       "nome": "Portal NF-e",
       "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
-      "consultadoEm": "24/12/2026 23:21:22",
+      "consultadoEm": "25/12/2026 23:10:10",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Nenhum documento publicado hoje (NTs e Informes Técnicos verificados)."
@@ -21,7 +21,7 @@
     {
       "nome": "CGIBS",
       "url": "https://www.cgibs.gov.br/noticias",
-      "consultadoEm": "24/12/2026 23:21:34",
+      "consultadoEm": "25/12/2026 23:10:23",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Nenhuma publicação do CGIBS hoje."
@@ -29,7 +29,7 @@
     {
       "nome": "Portal MDF-e",
       "url": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Noticias",
-      "consultadoEm": "24/12/2026 23:21:37",
+      "consultadoEm": "25/12/2026 23:10:26",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhuma notícia com a data de hoje encontrada."
@@ -37,78 +37,15 @@
     {
       "nome": "Portal NF-ABI",
       "url": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-      "consultadoEm": "24/12/2026 23:21:42",
-      "encontrouItensHoje": true,
-      "itens": [
-        {
-          "titulo": "Tabela de Aliquotas da CBS v2.00",
-          "dataPublicacao": "24/12/2026",
-          "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT 2026.002 v.2.00 - Aliquotas da CBS.xlsx",
-          "resumoCurto": "Acompanha o IT 2026.002 v2.00",
-          "tags": [
-            "NF-ABI",
-            "CBS"
-          ],
-          "portalOrigem": "Portal NF-ABI",
-          "tipoConteudo": "documentação técnica",
-          "confianca": "alta",
-          "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-          "linkResolvido": true,
-          "status": "vigente"
-        },
-        {
-          "titulo": "Tabela de Redutor de Compras governamentais v1.00",
-          "dataPublicacao": "24/12/2026",
-          "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT 2026.005 v.1.00 - Redutor de Compras Governamentais para CBS.xlsx",
-          "resumoCurto": "Acompanha o IT 2026.005 v1.00",
-          "tags": [
-            "NF-ABI"
-          ],
-          "portalOrigem": "Portal NF-ABI",
-          "tipoConteudo": "documentação técnica",
-          "confianca": "alta",
-          "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-          "linkResolvido": true,
-          "status": "vigente"
-        },
-        {
-          "titulo": "Informe Técnico 2026.002 v2.00",
-          "dataPublicacao": "24/12/2026",
-          "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT 2026.002 v.2.00 - Tabela de Aliquotas da CBS.pdf",
-          "resumoCurto": "Divulga tabela de alíquotas da CBS",
-          "tags": [
-            "NF-ABI",
-            "CBS"
-          ],
-          "portalOrigem": "Portal NF-ABI",
-          "tipoConteudo": "documentação técnica",
-          "confianca": "alta",
-          "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-          "linkResolvido": true,
-          "status": "vigente"
-        },
-        {
-          "titulo": "Informe Técnico 2026.005 v1.00",
-          "dataPublicacao": "24/12/2026",
-          "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT 2026.005 v.1.00 - Tabela de Redutor de Compras Governamentais para CBS.pdf",
-          "resumoCurto": "Divulga a tabela de redutor de compras governamentais",
-          "tags": [
-            "NF-ABI"
-          ],
-          "portalOrigem": "Portal NF-ABI",
-          "tipoConteudo": "documentação técnica",
-          "confianca": "alta",
-          "linkLista": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
-          "linkResolvido": true,
-          "status": "vigente"
-        }
-      ],
-      "observacoes": ""
+      "consultadoEm": "25/12/2026 23:10:31",
+      "encontrouItensHoje": false,
+      "itens": [],
+      "observacoes": "Portal verificado. Nenhum documento atualizado hoje."
     },
     {
       "nome": "Portal BP-e",
       "url": "https://dfe-portal.svrs.rs.gov.br/Bpe/Noticias",
-      "consultadoEm": "24/12/2026 23:21:44",
+      "consultadoEm": "25/12/2026 23:10:34",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhuma notícia com a data de hoje encontrada."
@@ -116,16 +53,16 @@
     {
       "nome": "NFS-e RTC",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
-      "consultadoEm": "24/12/2026 23:21:46",
+      "consultadoEm": "25/12/2026 23:10:36",
       "encontrouItensHoje": false,
       "itens": [],
       "observacoes": "Portal verificado. Nenhum documento RTC publicado hoje."
     }
   ],
-  "totalItens": 4,
+  "totalItens": 0,
   "totalPortaisVerificados": 7,
-  "totalPortaisComItens": 1,
-  "totalPortaisSemItens": 6,
+  "totalPortaisComItens": 0,
+  "totalPortaisSemItens": 7,
   "portaisIndisponiveis": [],
   "erros": []
 }
