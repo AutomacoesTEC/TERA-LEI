@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-30T02:34:39.760093",
+  "ultima_atualizacao": "2026-12-31T02:24:21.610341",
   "descricao": "Publicações e marcos da Reforma Tributária do Consumo (EC 132/2023, LC 214/2025). Atualizado diariamente pelo curador automático.",
   "categorias": [
     "Legislação",
@@ -26,6 +26,42 @@
     "DOU"
   ],
   "itens": [
+    {
+      "id": "8947c89787b45aa4",
+      "data": "2026-12-30",
+      "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "Split Payment"
+      ],
+      "resumo": "Primeira etapa será opcional e restrita às operações entre empresas e não afetará as compras dos consumidores finais. Cronograma garante uma transição segura, sem alterar os prazos de cobrança dos novos tributos ou o direito ao aproveitamento de créditos",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
+    {
+      "id": "1422a953d31736ad",
+      "data": "2026-12-30",
+      "titulo": "Receita Federal e CGIBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma",
+      "categoria": "Comunicado",
+      "tags": [
+        "IBS",
+        "CGIBS",
+        "Comitê Gestor",
+        "RTC"
+      ],
+      "resumo": "PNCT segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes na transição para o novo sistema tributário",
+      "fonte": "CGIBS",
+      "link": "https://www.cgibs.gov.br/noticias",
+      "linkLista": "https://www.cgibs.gov.br/noticias",
+      "linkResolvido": false,
+      "status": "vigente"
+    },
     {
       "id": "09185e78a30a214e",
       "data": "2026-12-24",
