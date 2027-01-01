@@ -14233,3 +14233,58 @@ Require stack:
 [2026-12-31T02:24:10.935Z] [INFO ]     Portal BP-e          ok         0 item(ns)  287ms
 [2026-12-31T02:24:10.935Z] [INFO ]     NFS-e RTC            ok         0 item(ns)  2000ms
 [2026-12-31T02:24:10.935Z] [INFO ] ══════════════════════════════════════════════════
+[2027-01-01T02:35:07.085Z] [INFO ] ══════════════════════════════════════════════════
+[2027-01-01T02:35:07.086Z] [INFO ]   TERA Curador Reforma v2  —  Início de execução 
+[2027-01-01T02:35:07.086Z] [INFO ] ══════════════════════════════════════════════════
+[2027-01-01T02:35:07.339Z] [INFO ] Data verificação (BRT): 31/12/2026
+[2027-01-01T02:35:07.339Z] [INFO ] Data execução    (BRT): 31/12/2026 23:35:07
+[2027-01-01T02:35:07.340Z] [INFO ] [CT-e] Iniciando coleta
+[2027-01-01T02:35:08.661Z] [INFO ] [CT-e] 0 item(ns) do dia
+[2027-01-01T02:35:08.662Z] [INFO ] [1/7] CT-e Informes — 0 item(ns) (1322ms)
+[2027-01-01T02:35:08.662Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:10.163Z] [INFO ] [NF-e] Iniciando coleta (NTs + Informes Técnicos)
+[2027-01-01T02:35:11.907Z] [WARN ] [NF-e] Tentativa 1 falhou (https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=): unable to get local issuer certificate. Retentando...
+[2027-01-01T02:35:15.611Z] [ERROR] [NF-e][nota técnica] Erro: unable to get local issuer certificate
+[2027-01-01T02:35:15.611Z] [INFO ] [NF-e][nota técnica] 0 item(ns) do dia
+[2027-01-01T02:35:17.219Z] [WARN ] [NF-e] Tentativa 1 falhou (https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=): unable to get local issuer certificate. Retentando...
+[2027-01-01T02:35:20.918Z] [ERROR] [NF-e][informe técnico] Erro: unable to get local issuer certificate
+[2027-01-01T02:35:20.918Z] [INFO ] [NF-e][informe técnico] 0 item(ns) do dia
+[2027-01-01T02:35:20.918Z] [INFO ] [2/7] Portal NF-e — 0 item(ns) (10755ms)
+[2027-01-01T02:35:20.918Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:22.421Z] [INFO ] [CGIBS] Iniciando coleta via RSS
+[2027-01-01T02:35:23.248Z] [INFO ] [CGIBS] 0 item(ns) do dia
+[2027-01-01T02:35:23.249Z] [INFO ] [3/7] CGIBS — 0 item(ns) (829ms)
+[2027-01-01T02:35:23.249Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:24.750Z] [INFO ] [MDF-e] Iniciando coleta
+[2027-01-01T02:35:28.434Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Mdfe/Noticias
+[2027-01-01T02:35:28.754Z] [INFO ] [MDF-e] 0 item(ns) do dia
+[2027-01-01T02:35:28.754Z] [INFO ] [4/7] Portal MDF-e — 0 item(ns) (4005ms)
+[2027-01-01T02:35:28.754Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:30.256Z] [INFO ] [NF-ABI] Iniciando coleta
+[2027-01-01T02:35:30.500Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos
+[2027-01-01T02:35:32.015Z] [INFO ] [NF-ABI] 0 item(ns) do dia
+[2027-01-01T02:35:32.016Z] [INFO ] [5/7] Portal NF-ABI — 0 item(ns) (1760ms)
+[2027-01-01T02:35:32.016Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:33.517Z] [INFO ] [BP-e] Iniciando coleta
+[2027-01-01T02:35:33.775Z] [INFO ] [proxyFetch] ✓ via proxy (status 200): https://dfe-portal.svrs.rs.gov.br/Bpe/Noticias
+[2027-01-01T02:35:33.813Z] [INFO ] [BP-e] 0 item(ns) do dia
+[2027-01-01T02:35:33.814Z] [INFO ] [6/7] Portal BP-e — 0 item(ns) (298ms)
+[2027-01-01T02:35:33.814Z] [INFO ]    ⏳ 1500ms...
+[2027-01-01T02:35:35.314Z] [INFO ] [NFS-e RTC] Iniciando coleta
+[2027-01-01T02:35:37.348Z] [INFO ] [NFS-e RTC] 0 item(ns) do dia
+[2027-01-01T02:35:37.348Z] [INFO ] [7/7] NFS-e RTC — 0 item(ns) (2034ms)
+[2027-01-01T02:35:37.349Z] [INFO ] JSON salvo: /home/runner/work/TERA-LEI/TERA-LEI/curador-reforma/data/reforma_curadoria.json
+[2027-01-01T02:35:37.349Z] [INFO ] Enviando notificação Telegram...
+[2027-01-01T02:35:37.349Z] [INFO ] [Telegram] Enviando 1 parte(s) para chat_id 1004062605…
+[2027-01-01T02:35:38.334Z] [INFO ] [Telegram] Mensagem enviada (id: 368)
+[2027-01-01T02:35:38.334Z] [INFO ] ══════════════════════════════════════════════════
+[2027-01-01T02:35:38.334Z] [INFO ]   Concluído em 31.2s: 0 item(ns) · 0/7 portais · 0 erro(s) · 0 bloqueado(s)
+[2027-01-01T02:35:38.334Z] [INFO ]   Breakdown por portal:
+[2027-01-01T02:35:38.334Z] [INFO ]     CT-e Informes        ok         0 item(ns)  1322ms
+[2027-01-01T02:35:38.334Z] [INFO ]     Portal NF-e          ok         0 item(ns)  10755ms
+[2027-01-01T02:35:38.334Z] [INFO ]     CGIBS                ok         0 item(ns)  829ms
+[2027-01-01T02:35:38.334Z] [INFO ]     Portal MDF-e         ok         0 item(ns)  4005ms
+[2027-01-01T02:35:38.334Z] [INFO ]     Portal NF-ABI        ok         0 item(ns)  1760ms
+[2027-01-01T02:35:38.334Z] [INFO ]     Portal BP-e          ok         0 item(ns)  298ms
+[2027-01-01T02:35:38.334Z] [INFO ]     NFS-e RTC            ok         0 item(ns)  2034ms
+[2027-01-01T02:35:38.334Z] [INFO ] ══════════════════════════════════════════════════
